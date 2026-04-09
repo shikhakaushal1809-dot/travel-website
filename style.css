@@ -1,0 +1,58 @@
+/* Skip to Main Content */
+.skip-link {
+    position: absolute;
+    top: -40px;
+    left: 0;
+    background: black;
+    color: white;
+    padding: 8px;
+}
+
+.skip-link:focus {
+    top: 0;
+}
+
+/* Navigation styling */
+.nav {
+    display: flex;
+    justify-content: space-around;
+    background-color: #333;
+    padding: 10px;
+}
+
+.nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Hover effect */
+.nav a:hover {
+    color: yellow;
+}
+
+/* Image box model */
+img {
+    border: 3px solid black;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+/* Grid layout */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+/* Flex layout */
+.flex {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+
+/* nth-child styling */
+.flex img:nth-child(odd) {
+    border-radius: 50%;
+}
